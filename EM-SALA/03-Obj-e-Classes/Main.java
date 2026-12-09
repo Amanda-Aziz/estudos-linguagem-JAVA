@@ -1,13 +1,14 @@
 public class Main {
     public static void main(String[] args) {
-        Cliente c1 = new Cliente("Pedro", 30.0);
 
-        c1.calculo(); //vazio
-        c1.entrada = Ticket.NORMAL;
-        c1.calculo(); //calculo normal
+        Cliente c1 = new Cliente("Amanda", 30.0);
 
-        System.out.println("TESTE: " + (30 * Ticket.NORMAL.desconto));
-        
+        c1.calculo(); // Ticket não inserido
+        c1.setEntrada(Ticket.NORMAL);
+        c1.calculo(); // Cálculo normal
+
+        System.out.println("TESTE: " + (30 * Ticket.NORMAL.getDesconto()));
+
         System.out.println(c1.getNome());
         System.out.println(c1);
         System.out.println("\n");

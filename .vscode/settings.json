@@ -1,0 +1,21 @@
+{
+    "java.project.sourcePaths": [
+        "INICIO",
+        "SIMULADOS/Academia",
+        "EM-SALA/01-",
+        "EM-SALA/02-",
+        "EM-SALA/03-Obj-e-Classes",
+        "EM-SALA/04-Obj-Classes-Tipos/Atividade4.5",
+        "EM-SALA/04-Obj-Classes-Tipos/Atividade4.6",
+        "EM-SALA/05-Heranca",
+        "EM-SALA/06-Sobrecarga-Sobrescrita/Atividade6.5",
+        "EM-SALA/06-Sobrecarga-Sobrescrita/Atividade6.5.2",
+        "EM-SALA/07-ArrayList",
+        "EM-SALA/08-Classe-Abstrata-e-Interfaces",
+        "EM-SALA/08-Classe-Abstrata-e-Interfaces/Atividade8.5",
+        "EM-SALA/08-Classe-Abstrata-e-Interfaces/Atividade12",
+        "EM-SALA/09-Excecoes",
+        "EM-SALA/09-Excecoes/Atividade14",
+        "EM-SALA/10-Concorrencia"
+    ]
+}

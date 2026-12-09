@@ -1,9 +1,9 @@
 public class Cliente {
-    Ticket entrada;
+    private Ticket entrada;
     private String nome;
     private double valor;
 
-    //GETS E SETS
+    // GETS E SETS
     public String getNome() {
         return nome;
     }
@@ -16,30 +16,42 @@ public class Cliente {
     public void setValor(double valor) {
         this.valor = valor;
     }
-    
-    //construtor sem ticket
-    public Cliente(String nome, double valor){
+    public Ticket getEntrada() {
+        return entrada;
+    }
+    public void setEntrada(Ticket entrada) {
+        this.entrada = entrada;
+    }
+
+    // Construtor sem ticket
+    public Cliente(String nome, double valor) {
         this.nome = nome;
         this.valor = valor;
     }
 
-    //construtor
+    // Construtor com ticket
     public Cliente(Ticket entrada, String nome, double valor) {
         this.entrada = entrada;
         this.nome = nome;
         this.valor = valor;
     }
 
-    //metodos
-    public void calculo(){
-        if(entrada != null){
-            System.out.println("Desconto anunciado: " + entrada.desconto);
-            double novovalor = entrada.desconto * valor;
+    // MÉTODO
+    public void calculo() {
+
+        if (entrada != null) {
+
+            System.out.println("Desconto anunciado: " + entrada.getDesconto());
+
+            double novovalor = valor - (entrada.getDesconto() * valor);
+
             System.out.println("Novo valor: " + novovalor);
             System.out.println("O valor do Ticket é: " + valor);
             System.out.println("E o tipo do Ticket é: " + entrada);
-        }else{
+
+        } else {
             System.out.println("\nTicket não inserido.");
         }
     }
+    
 }

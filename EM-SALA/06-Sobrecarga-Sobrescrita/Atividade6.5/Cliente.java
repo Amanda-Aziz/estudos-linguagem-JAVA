@@ -5,7 +5,6 @@ public class Cliente {
     private String endereco;
     private boolean bomCliente;
     private Item[] carrinhoDeCompras;
-    public Ticket entrada;
 
     //GETS E SETS
     public String getNome() {

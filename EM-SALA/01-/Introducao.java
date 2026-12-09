@@ -1,4 +1,3 @@
-package Aula1;
 import java.util.Scanner;
 
 public class Introducao {
