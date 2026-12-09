@@ -1,10 +1,24 @@
-# ☕ Meus Estudos em Java
+<div align="center"> 
+    
+# [![My Skills](https://skillicons.dev/icons?i=java)](https://skillicons.dev) JAVA — Estudos e Prática
+    
+</div>
 
-Repositório criado para registrar minha evolução, anotações e códigos durante o aprendizado da linguagem Java.
+Repositório dedicado ao estudo da linguagem **Java**, com foco nos fundamentos da **Programação Orientada a Objetos (POO)**.
 
-## 🚀 Primeiro Marco: Olá Mundo!
+O objetivo é reunir e organizar códigos desenvolvidos durante as aulas, anotações pessoais, conteúdos teóricos e resoluções de questões de simulados, servindo como material de consulta e acompanhamento da evolução no aprendizado.
 
-Todo grande ciclo na programação começa com o clássico "Olá Mundo". Este foi o meu ponto de partida:
+
+## 📚 Conteúdo do Repositório
+
+- **Estudos em aula:** códigos, exemplos e exercícios desenvolvidos durante as aulas.
+- **Anotações:** registros e resumos dos conteúdos estudados.
+- **Simulados:** questões, resoluções e revisões para fixação do aprendizado.
+- **Prática em Java:** implementação de conceitos e aplicação dos conhecimentos adquiridos.
+
+## 💻 Primeiro Programa
+
+Exemplo inicial desenvolvido durante os estudos:
 
 ```java
 package primeiroprograma;
@@ -16,7 +30,9 @@ public class PrimeiroPrograma {
 }
 ```
 
-## 👤 Autor
+## 👩‍💻 Autora
 
-Desenvolvido por **[Amanda-Aziz](https://github.com/Amanda-Aziz)**. 
-Se quiser acompanhar minha jornada ou se conectar comigo, você pode me encontrar no [LinkedIn](https://www.linkedin.com/in/amanda-aziz-30a30p/).
+**[Amanda Aziz](https://github.com/Amanda-Aziz)**
+
+- GitHub: [@Amanda-Aziz](https://github.com/Amanda-Aziz)
+- LinkedIn: [Amanda Aziz](https://www.linkedin.com/in/amanda-aziz-30a30p/)
