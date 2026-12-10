@@ -1,4 +1,4 @@
-# Aula 09 — Classes Abstratas e Interfaces em Java
+# Aula 08 — Classes Abstratas e Interfaces em Java
 
 Nesta aula, estudaremos dois conceitos importantes da Programação Orientada a Objetos: **classes abstratas** e **interfaces**.
 
