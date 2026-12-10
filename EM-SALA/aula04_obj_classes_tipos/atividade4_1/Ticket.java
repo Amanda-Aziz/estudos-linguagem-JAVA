@@ -1,4 +1,4 @@
-package aula03_obj_classes;
+package aula04_obj_classes_tipos.atividade4_1;
 public enum Ticket { 
     NORMAL(0.0),
     MEIA_ENTRADA(0.5),

@@ -1,4 +1,5 @@
-package aula03_obj_classes;
+package aula04_obj_classes_tipos.atividade4_1;
+
 public class Main {
     public static void main(String[] args) {
         Cliente c1 = new Cliente("Pedro", 30.0);

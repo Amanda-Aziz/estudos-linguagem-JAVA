@@ -1,4 +1,4 @@
-package aula03_obj_classes;
+package aula04_obj_classes_tipos.atividade4_1;
 
 public class Cliente {
     private Ticket entrada;

@@ -1,4 +1,4 @@
-package aula04_obj_classes_tipos.atividade4_6;
+package aula04_obj_classes_tipos.atividade4_3;
 
 public class Cliente {
     private String nome;

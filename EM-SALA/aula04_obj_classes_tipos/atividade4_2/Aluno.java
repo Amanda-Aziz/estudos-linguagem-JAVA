@@ -1,4 +1,5 @@
-package aula04_obj_classes_tipos.atividade4_5;
+package aula04_obj_classes_tipos.atividade4_2;
+
 public class Aluno {
     private String nome;
     private int idade;
@@ -36,6 +37,6 @@ public class Aluno {
         this.nome = nome;
         this.idade = idade;
         this.matricula = matricula;
-        this.presenca = null;
+        this.presenca = null; //inicialmente, o vetor de presenca é nulo, pois o aluno ainda não tem registro de presença
     }
 }

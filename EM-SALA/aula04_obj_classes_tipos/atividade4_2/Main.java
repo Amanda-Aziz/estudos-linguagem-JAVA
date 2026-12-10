@@ -1,4 +1,4 @@
-package aula04_obj_classes_tipos.atividade4_5;
+package aula04_obj_classes_tipos.atividade4_2;
 public class Main {
     public static void main(String[] args) {
         Aluno aluno1 = new Aluno("Amanda",20,1001);

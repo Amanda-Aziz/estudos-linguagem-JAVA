@@ -258,15 +258,3 @@ também produz uma linha em branco.
 
   `System.out.println()`   `Main` e `calculo()`    Imprime no console.
   ------------------------------------------------------------------------
-
-## 8. Como executar
-
-Deixe `Main.java`, `Cliente.java` e `Ticket.java` na mesma pasta. No
-terminal, execute:
-
-``` bash
-javac Main.java Cliente.java Ticket.java
-java Main
-```
-
-`javac` compila os arquivos e `java Main` executa o método `main`.

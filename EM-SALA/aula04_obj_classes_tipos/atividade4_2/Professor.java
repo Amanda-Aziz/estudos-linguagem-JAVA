@@ -1,4 +1,4 @@
-package aula04_obj_classes_tipos.atividade4_5;
+package aula04_obj_classes_tipos.atividade4_2;
 public class Professor {
     private String nome;
     private int idade;
@@ -42,18 +42,18 @@ public class Professor {
     //--------------------------------------------------------- METODOS
 
     public void IniciarAula() {
-        if (!sala.isOcupada()) { // a sala NÃO esta ocupada?
+        if (!sala.isOcupada()) { //verifica se a sala está ocupada, se não estiver, ele inicia a aula
             System.out.println("A aula está acontecendo com o professor "+ nome +", matrícula " + matricula); 
-            sala.Alternar(); // muda a sala para ocupada
-        } else { // se a sala já estiver ocupada
+            sala.Alternar(); // então ele inverte o estado da sala, A aula começou → a sala fica ocupada.
+        } else { //se a sala já estiver ocupada
             System.out.println("A sala está ocupada.");
         }
     }
 
     public void Chamada(boolean[] chamada) {
         
-        if (!sala.isOcupada()) {// a sala NAO esta ocupada?
-            System.out.println("Não existe aula acontecendo.");
+        if (!sala.isOcupada()) {//verifica se a sala está ocupada, se não estiver, ele não pode fazer a chamada
+            System.out.println("Não há aula acontecendo.");
             return;
         }
 
@@ -64,13 +64,13 @@ public class Professor {
             return;
         }
 
-        //vvvvvvvvvvv Sala.java -> Aluno[] turma 
+        //Sala.java -> Aluno[] turma 
         Aluno[] turma = sala.getTurma(); //Aqui você pega o vetor de alunos que está dentro da sala
 
         for (int i = 0; i < 10; i++) {  //Passa pelos 10 lugares da turma
             if (turma[i] != null) { //Existe um aluno nessa posição?
-                if (turma[i].getPresenca() == null) { //Esse alunoja tem um vetor para guardar as presenças?
-                    turma[i].setPresenca(new Boolean[10]); //Se ainda não possui...Cria um vetor com 10 posi
+                if (turma[i].getPresenca() == null){ //verifica se o aluno ainda não possui um vetor de presença
+                    turma[i].setPresenca(new Boolean[10]); //se não possuir, ele cria um vetor de presença com 10 posições
                 }
                 turma[i].getPresenca()[dia] = chamada[i]; //registra a presença
             }

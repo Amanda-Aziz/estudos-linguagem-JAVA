@@ -1,6 +1,6 @@
 package aula05_heranca;
-
 import java.util.Random;
+
 public class Funcionario extends Cliente {
     private String cargo;
 
