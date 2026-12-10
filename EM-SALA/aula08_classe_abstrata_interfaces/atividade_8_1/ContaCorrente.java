@@ -1,4 +1,4 @@
-package aula08_classe_abstrata_interfaces.atividade_12;
+package aula08_classe_abstrata_interfaces.atividade_8_1;
 
 public class ContaCorrente extends ContaBancaria implements Imprimivel {
     private double taxaDeOperacao;

@@ -9,7 +9,6 @@ public class Lampada implements Tomada{
     public Lampada(String marca, int tensao) {
         this.marca = marca;
         this.tensao = tensao;
-        // this.funcionando = funcionando;
     }
 
     //metodos

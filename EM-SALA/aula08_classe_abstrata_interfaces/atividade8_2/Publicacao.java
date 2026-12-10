@@ -1,4 +1,4 @@
-package aula08_classe_abstrata_interfaces.atividade8_5;
+package aula08_classe_abstrata_interfaces.atividade8_2;
 
 public class Publicacao implements Compartilhavel{
     private String autor;
