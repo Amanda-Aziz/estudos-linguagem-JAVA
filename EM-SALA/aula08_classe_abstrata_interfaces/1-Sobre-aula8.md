@@ -4,9 +4,9 @@ Nesta aula, estudaremos dois conceitos importantes da Programação Orientada a 
 
 Esses recursos permitem organizar melhor a estrutura de um sistema, reaproveitar código, definir contratos e trabalhar com polimorfismo.
 
----
+## 📚 Conteúdos abordados
 
-## 1. Revisão da aula anterior
+### 1. Revisão da aula anterior
 
 Na aula anterior, foram estudados:
 
@@ -16,9 +16,7 @@ Na aula anterior, foram estudados:
 
 Nesta aula, esses conceitos serão utilizados para compreender como estruturar hierarquias de classes e definir comportamentos que diferentes classes devem implementar.
 
----
-
-## 2. O problema da herança: Conta Bonificada
+### 2. O problema da herança: Conta Bonificada
 
 Considere um sistema bancário com uma classe `Conta` e suas subclasses.
 
@@ -31,13 +29,13 @@ Também existe o método `renderBonus()`, responsável por incorporar o bônus a
 
 Esse exemplo mostra que algumas subclasses podem modificar o comportamento herdado.
 
-### 2.1. Efeito colateral
+#### 2.1. Efeito colateral
 
 O efeito colateral é um fenômeno que interfere em uma situação além do esperado, provocando algo como consequência do evento principal.
 
 No contexto da programação, é importante observar se a alteração de um método produz consequências que afetam outras partes do sistema.
 
-### 2.2. Subclasses e comportamento
+#### 2.2. Subclasses e comportamento
 
 Os objetos de uma subclasse devem se comportar como os objetos da superclasse.
 
@@ -54,9 +52,7 @@ O material apresenta exemplos de subclasses de `Conta`:
 
 Cada uma pode apresentar comportamentos diferentes, mas é necessário observar se a redefinição dos métodos preserva o comportamento esperado.
 
----
-
-## 3. Repensando a estrutura das classes
+### 3. Repensando a estrutura das classes
 
 Uma alternativa apresentada é reorganizar a hierarquia de contas.
 
@@ -75,15 +71,13 @@ Entretanto, surge uma questão: seria possível criar objetos diretamente da cla
 
 Isso nos leva ao conceito de tipo abstrato.
 
----
-
-## 4. Classe abstrata
+### 4. Classe abstrata
 
 Uma classe abstrata é um tipo especial de classe que pode ser utilizado na estrutura do sistema, mas **não pode ser instanciado**.
 
 Em Java, uma classe abstrata é declarada utilizando a palavra-chave `abstract`.
 
-### 4.1. Características
+#### 4.1. Características
 
 Uma classe abstrata:
 
@@ -94,7 +88,7 @@ Uma classe abstrata:
 - Pode possuir métodos abstratos, que não apresentam implementação;
 - Serve como base para outras classes.
 
-### 4.2. Métodos abstratos
+#### 4.2. Métodos abstratos
 
 Um método abstrato é declarado sem corpo, ou seja, sem implementação.
 
@@ -122,7 +116,7 @@ Observe que:
 - `metodo1()` é concreto, pois possui implementação;
 - `metodoAbstrato()` não possui corpo e deverá ser implementado por uma subclasse concreta.
 
-### 4.3. Exemplo prático: ContaGeral
+#### 4.3. Exemplo prático: ContaGeral
 
 O material apresenta uma classe abstrata para representar uma conta bancária:
 
@@ -157,7 +151,7 @@ public abstract class ContaGeral {
 
 Mesmo não podendo ser instanciada, `ContaGeral` possui construtores. Eles permitem que as subclasses reutilizem a inicialização dos atributos.
 
-### 4.4. Declarando métodos abstratos
+#### 4.4. Declarando métodos abstratos
 
 Uma classe abstrata também pode definir operações que deverão ser implementadas pelas subclasses.
 
@@ -182,7 +176,7 @@ public abstract class Conta {
 
 Os métodos `creditar()` e `debitar()` são abstratos. Portanto, as subclasses deverão fornecer suas implementações, caso sejam classes concretas.
 
-### 4.5. Implementação nas subclasses
+#### 4.5. Implementação nas subclasses
 
 Uma subclasse pode herdar de `ContaGeral` e implementar os métodos necessários.
 
@@ -214,7 +208,7 @@ A palavra-chave `super` é utilizada para chamar os construtores da superclasse.
 
 O método `debitar()` verifica se existe saldo suficiente e se a conta está ativa antes de realizar o débito.
 
-### 4.6. Outro exemplo: ContaImposto
+#### 4.6. Outro exemplo: ContaImposto
 
 O material apresenta também uma conta que desconta um imposto durante o débito.
 
@@ -246,9 +240,7 @@ public class ContaImposto extends ContaGeral {
 
 A taxa é calculada multiplicando o valor do débito por `TAXA`. Depois, o valor do débito somado ao imposto é descontado do saldo.
 
----
-
-## 5. Propriedades das classes abstratas
+### 5. Propriedades das classes abstratas
 
 O material destaca algumas regras importantes:
 
@@ -260,7 +252,7 @@ O material destaca algumas regras importantes:
 6. Uma classe `final` não pode conter métodos abstratos.
 7. Uma classe pode ser declarada como `abstract` mesmo sem possuir métodos abstratos. Nesse caso, permite o reuso, mas não permite a instanciação.
 
-### 5.1. Classe abstrata e polimorfismo
+#### 5.1. Classe abstrata e polimorfismo
 
 O polimorfismo permite utilizar uma referência do tipo abstrato para apontar para objetos de subclasses diferentes.
 
@@ -289,7 +281,7 @@ Observe que:
 - `ca2` recebe um objeto `ContaImposto`;
 - Cada objeto executa o comportamento correspondente à sua classe.
 
-### 5.2. Utilização das classes abstratas
+#### 5.2. Utilização das classes abstratas
 
 As classes abstratas ajudam a:
 
@@ -298,15 +290,13 @@ As classes abstratas ajudam a:
 - Definir contratos a serem realizados pelas subclasses;
 - Tornar o polimorfismo mais claro.
 
----
-
-## 6. Interfaces
+### 6. Interfaces
 
 As interfaces aparecem como uma solução para situações em que diferentes classes precisam oferecer os mesmos métodos, mesmo que não estejam relacionadas por herança.
 
 O exemplo apresentado é o de um auditor bancário.
 
-### 6.1. Exemplo: Auditor Bancário
+#### 6.1. Exemplo: Auditor Bancário
 
 O sistema auditor avalia a saúde financeira dos bancos.
 
@@ -337,7 +327,7 @@ public class Auditor {
 }
 ```
 
-### 6.2. O problema da duplicação de código
+#### 6.2. O problema da duplicação de código
 
 E se existirem diferentes tipos de banco?
 
@@ -354,7 +344,7 @@ O ideal seria que o mesmo auditor pudesse investigar qualquer banco que possuís
 
 Esse problema é especialmente relevante quando as classes envolvidas não estão relacionadas por uma hierarquia de herança.
 
-### 6.3. Solução: interfaces
+#### 6.3. Solução: interfaces
 
 Uma interface define um tipo de forma abstrata, indicando as assinaturas dos métodos que os objetos daquele tipo devem oferecer.
 
@@ -368,7 +358,7 @@ Características apresentadas no material:
 - Não possui construtores;
 - Não permite criar objetos diretamente.
 
-### 6.4. Declarando uma interface
+#### 6.4. Declarando uma interface
 
 Em Java, utiliza-se a palavra-chave `interface`.
 
@@ -396,9 +386,7 @@ interface QualquerBanco {
 
 Essa interface estabelece que uma classe que a implemente deverá oferecer os métodos `saldoTotal()` e `numContas()`.
 
----
-
-## 7. Tipo e subtipo
+### 7. Tipo e subtipo
 
 Classes e interfaces são tipos.
 
@@ -409,7 +397,7 @@ Também são utilizados os conceitos de supertipo e subtipo:
 
 As interfaces permitem uma forma de herança múltipla, chamada no material de **herança múltipla de assinatura**.
 
-### 7.1. Interface estendendo outras interfaces
+#### 7.1. Interface estendendo outras interfaces
 
 Uma interface pode estender várias interfaces:
 
@@ -421,7 +409,7 @@ interface I extends I1, I2, ..., In {
 }
 ```
 
-### 7.2. Classe implementando interfaces
+#### 7.2. Classe implementando interfaces
 
 Uma classe pode herdar de uma classe e implementar várias interfaces:
 
@@ -440,9 +428,7 @@ Nesse exemplo:
 
 **Diferença importante:** uma classe pode estender apenas uma classe, mas pode implementar várias interfaces.
 
----
-
-## 8. Interfaces e métodos
+### 8. Interfaces e métodos
 
 O material apresenta as seguintes propriedades:
 
@@ -452,7 +438,7 @@ O material apresenta as seguintes propriedades:
 - Não podem ser `private`;
 - Não podem ser `protected`.
 
-### 8.1. Atributos em interfaces
+#### 8.1. Atributos em interfaces
 
 Segundo o material, interfaces não podem conter atributos comuns.
 
@@ -470,7 +456,7 @@ public interface Banco {
 
 Antes do suporte dado a tipos enumeráveis, interfaces eram utilizadas como repositórios de constantes. Atualmente, essa prática é desaconselhada pelo material.
 
-### 8.2. Vantagens das interfaces
+#### 8.2. Vantagens das interfaces
 
 As interfaces ajudam a evitar duplicação de código por meio da definição de um tipo genérico, que pode ser implementado por várias classes não relacionadas.
 
@@ -481,7 +467,7 @@ Assim:
 - Cada classe pode possuir uma implementação diferente dos métodos;
 - O mesmo código pode trabalhar com objetos de classes distintas por meio do tipo da interface.
 
-### 8.3. Exemplo de uso
+#### 8.3. Exemplo de uso
 
 O material apresenta uma classe `Circulo` que estende `Forma` e implementa três interfaces:
 
@@ -507,9 +493,7 @@ res4 = c instanceof Movimentacao;
 
 Nesse exemplo, os resultados são verdadeiros, pois o objeto é um `Circulo`, que também implementa as três interfaces.
 
----
-
-## 9. Classes abstratas vs. interfaces
+### 9. Classes abstratas vs. interfaces
 
 As duas estruturas permitem definir tipos abstratos, mas possuem finalidades diferentes.
 
@@ -520,7 +504,7 @@ As duas estruturas permitem definir tipos abstratos, mas possuem finalidades dif
 | Utilizam herança simples de classes. | Permitem herança múltipla de assinaturas. |
 | Uma classe só pode ter uma superclasse. | Uma classe pode implementar várias interfaces. |
 
-### 9.1. Quando utilizar cada uma?
+#### 9.1. Quando utilizar cada uma?
 
 **Classe abstrata:**
 
@@ -530,13 +514,11 @@ As duas estruturas permitem definir tipos abstratos, mas possuem finalidades dif
 
 É adequada quando classes diferentes precisam oferecer determinadas operações, mesmo sem compartilhar uma hierarquia de herança ou uma implementação comum.
 
----
-
-## 10. Exercícios propostos na aula
+### 10. Exercícios propostos na aula
 
 O PDF apresenta uma atividade prática envolvendo classes abstratas, interfaces, herança e `ArrayList`.
 
-### Exercício 1 — Classe ContaBancaria
+#### Exercício 1 — Classe ContaBancaria
 
 Crie uma classe abstrata `ContaBancaria` que contenha:
 
@@ -545,7 +527,7 @@ Crie uma classe abstrata `ContaBancaria` que contenha:
 - Método abstrato `sacar`, que recebe um parâmetro `double`;
 - Método abstrato `depositar`, que recebe um parâmetro `double`.
 
-### Exercício 2 — Conta Corrente e Conta Poupança
+#### Exercício 2 — Conta Corrente e Conta Poupança
 
 Crie as classes `ContaCorrente` e `ContaPoupanca`, que herdam de `ContaBancaria`.
 
@@ -562,7 +544,7 @@ Crie as classes `ContaCorrente` e `ContaPoupanca`, que herdam de `ContaBancaria`
 - Pode permitir um saque maior que o saldo atual;
 - O saldo pode ficar negativo, desde que não ultrapasse o limite.
 
-### Exercício 3 — Interface Imprimível
+#### Exercício 3 — Interface Imprimível
 
 Crie uma interface `Imprimivel` que declare o método:
 
@@ -574,7 +556,7 @@ Faça as classes `ContaCorrente` e `ContaPoupanca` implementarem essa interface.
 
 Na implementação do método, mostre os atributos de cada conta.
 
-### Exercício 4 — Classe executável e relatório
+#### Exercício 4 — Classe executável e relatório
 
 Crie uma classe executável na qual:
 
@@ -585,7 +567,7 @@ Crie uma classe executável na qual:
 5. Crie um objeto `Relatorio`;
 6. Execute o método `gerarRelatorio` para cada conta criada.
 
-### Exercício 5 — Transferência entre contas
+#### Exercício 5 — Transferência entre contas
 
 Incremente a classe `ContaBancaria` com o método `transferir`.
 
@@ -596,7 +578,7 @@ Esse método deverá receber:
 
 A transferência deverá retirar o valor da conta atual e depositá-lo na conta informada, utilizando os métodos `sacar()` e `depositar()`.
 
-### Exercício 6 — Classe Banco
+#### Exercício 6 — Classe Banco
 
 Crie uma classe `Banco` que possua um `ArrayList` de contas bancárias.
 
@@ -608,17 +590,15 @@ Implemente os métodos:
 
 O banco deverá aceitar contas correntes e contas poupança.
 
-### Exercício 7 — Banco implementando Imprimível
+#### Exercício 7 — Banco implementando Imprimível
 
 Faça a classe `Banco` implementar a interface `Imprimivel`.
 
 A implementação do método `mostrarDados()` deverá executar o método `mostrarDados()` de cada conta armazenada no banco.
 
----
+### 11. Revisão geral
 
-## 11. Revisão geral
-
-### Classes abstratas
+#### Classes abstratas
 
 - Não podem ser instanciadas;
 - Podem possuir atributos e métodos;
@@ -627,7 +607,7 @@ A implementação do método `mostrarDados()` deverá executar o método `mostra
 - Servem como base para outras classes;
 - Uma subclasse concreta deve implementar os métodos abstratos herdados.
 
-### Interfaces
+#### Interfaces
 
 - Definem assinaturas de métodos;
 - Estabelecem contratos que as classes devem seguir;
@@ -635,7 +615,7 @@ A implementação do método `mostrarDados()` deverá executar o método `mostra
 - Permitem que classes sem relação de herança compartilhem um mesmo tipo;
 - Uma classe pode implementar várias interfaces.
 
-### Principal diferença
+#### Principal diferença
 
 A classe abstrata é utilizada quando existe compartilhamento de estrutura e implementação entre classes.
 
