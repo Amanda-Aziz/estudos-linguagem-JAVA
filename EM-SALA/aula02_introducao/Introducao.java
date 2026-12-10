@@ -1,7 +1,9 @@
-package aula01;
+package aula02_introducao;
 import java.util.Scanner;
+
 public class Introducao {
 
+    //função que recebe dois numeros e retorna a soma deles
     public static int soma(int numero1, int numero2){
         System.out.println("Numero 1 " + numero1);
         System.out.println("Numero 2 " + numero2);
