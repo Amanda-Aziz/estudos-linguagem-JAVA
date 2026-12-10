@@ -1,5 +1,4 @@
-package aula09_excecoes.atividade_14;
-
+package aula09_excecoes.atividade_09_1;
 import java.util.Scanner;
 
 public class ExercicioVetor {
@@ -8,6 +7,7 @@ public class ExercicioVetor {
         Scanner scanner = new Scanner(System.in);
 
         System.out.println("Preencha o vetor de 10 posicoes (digite 'sair' para encerrar):");
+        
         while (true) {
             try {
                 System.out.print("Informe a posicao (0 a 9) ou 'sair': ");
@@ -30,9 +30,11 @@ public class ExercicioVetor {
         }
 
         System.out.print("Vetor final: [");
+
         for (int i = 0; i < vetor.length; i++) {
             System.out.print(vetor[i] + (i < vetor.length - 1 ? ", " : ""));
         }
+
         System.out.println("]");
         scanner.close();
     }

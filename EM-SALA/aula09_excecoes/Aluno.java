@@ -23,7 +23,7 @@ public class Aluno{
     public void media(double nota1, double nota2) throws NotaInvalidaException{
         if((nota1 > 10.0 || nota1< 0.0) || (nota2 > 10.0 || nota2< 0.0)){
             NotaInvalidaException nie = new NotaInvalidaException(); //nie: primeiras letras de NotaInvalidaException
-            throw nie;
+            throw nie; //nie é uma abreviação formada pelas iniciais de NotaInvalidaException. É apenas o nome escolhido para a variável que guarda a exceção.
         }else{
             nota = (nota1 + nota2)/2; 
             System.out.println("A media do aluno e: " + nota);

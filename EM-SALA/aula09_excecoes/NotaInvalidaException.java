@@ -5,9 +5,11 @@ package aula09_excecoes;
 // PASSO 3: tratar
 
 public class NotaInvalidaException extends Exception{
+
     public NotaInvalidaException(){
         super("\nNota inserida invalida, operacao abortada.\n");
     }
+    
     public NotaInvalidaException(double nota1, double nota2){
         String notasinvalidas = "";
         if(nota1 > 10 || nota1 < 0){

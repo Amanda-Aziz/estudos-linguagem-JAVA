@@ -1,5 +1,4 @@
-package aula09_excecoes.atividade_14;
-
+package aula09_excecoes.atividade_09_1;
 import java.util.Scanner;
 
 public class ExercicioSoma {
@@ -20,6 +19,7 @@ public class ExercicioSoma {
                 System.out.println("Entrada invalida! Digite um numero valido.");
             }
         }
+        
     }
 
     public static void main(String[] args) {

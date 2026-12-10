@@ -1,4 +1,4 @@
-package aula09_excecoes.atividade_14;
+package aula09_excecoes.atividade_09_1;
 
 public class AcimaDeCemException extends Exception {
     private double somaAnterior;

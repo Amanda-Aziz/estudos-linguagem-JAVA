@@ -1,4 +1,4 @@
-package aula10_concorrencia;
+package aula10_concorrencia_threads;
 
 public class Debito implements Runnable {
     private Conta conta;
